@@ -7,6 +7,7 @@ resource "azuread_group" "finance" {
 
   lifecycle {
     ignore_changes = [members] # membership owned by JML (Project 6)
+    prevent_destroy = true
   }
 }
 
@@ -19,6 +20,7 @@ resource "azuread_group" "hr" {
 
   lifecycle {
     ignore_changes = [members]
+    prevent_destroy = true
   }
 }
 
@@ -35,5 +37,6 @@ resource "azuread_group" "it" {
 
   lifecycle {
     ignore_changes = [members] # seeded at creation, then handed to JML
+    prevent_destroy = true
   }
 }
